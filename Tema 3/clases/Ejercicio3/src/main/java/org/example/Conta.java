@@ -34,7 +34,7 @@ public class Conta {
     }
 
     public double getImporte (){
-        return this.importe=importe;
+        return this.importe;
     }
 
     public void setImporte(double importe){
